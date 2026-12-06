@@ -1,0 +1,70 @@
+{
+  "env": {
+    "gpu": "Tesla T4",
+    "vram_gb": 14.56,
+    "vram_physical_gb": 14.56,
+    "torch": "2.14.1+cu130",
+    "transformers": "5.25.1",
+    "python": "3.13.16",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "dtype": "float16",
+    "new_tokens": 64,
+    "mamba_kernels": "pure PyTorch (chunked scan)",
+    "date": "2026-12-05"
+  },
+  "vram_cap": 0.92,
+  "runs": [
+    {
+      "model": "mamba",
+      "context": 1024,
+      "status": "ok",
+      "prefill_s": 6.901,
+      "decode_tok_s": 15.01,
+      "prefill_peak_gb": 3.42,
+      "state_gb": 0.0159,
+      "decode_peak_gb": 2.577,
+      "weights_gb": 2.56,
+      "cache_gb_theory": 0.0073,
+      "error": null
+    },
+    {
+      "model": "mamba",
+      "context": 2048,
+      "status": "ok",
+      "prefill_s": 13.613,
+      "decode_tok_s": 14.48,
+      "prefill_peak_gb": 3.498,
+      "state_gb": 0.0159,
+      "decode_peak_gb": 2.577,
+      "weights_gb": 2.56,
+      "cache_gb_theory": 0.0073,
+      "error": null
+    },
+    {
+      "model": "mamba",
+      "context": 4096,
+      "status": "ok",
+      "prefill_s": 26.922,
+      "decode_tok_s": 15.05,
+      "prefill_peak_gb": 3.624,
+      "state_gb": 0.0159,
+      "decode_peak_gb": 2.578,
+      "weights_gb": 2.56,
+      "cache_gb_theory": 0.0073,
+      "error": null
+    },
+    {
+      "model": "mamba",
+      "context": 8192,
+      "status": "ok",
+      "prefill_s": 53.716,
+      "decode_tok_s": 14.89,
+      "prefill_peak_gb": 3.875,
+      "state_gb": 0.016,
+      "decode_peak_gb": 2.578,
+      "weights_gb": 2.56,
+      "cache_gb_theory": 0.0073,
+      "error": null
+    }
+  ]
+}
